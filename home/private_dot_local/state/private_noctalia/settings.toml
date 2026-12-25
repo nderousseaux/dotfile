@@ -117,14 +117,13 @@ enabled = [ "noctalia/wallhaven" ]
 [theme]
 builtin = "Noctalia"
 mode = "auto"
-source = "builtin"
-wallpaper_scheme = "m3-content"
+source = "wallpaper"
 
 [wallpaper.default]
-path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+path = "/home/nadroux/Pictures/wallhaven-4d921l.jpg"
 
 [wallpaper.last]
-path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+path = "/home/nadroux/Pictures/wallhaven-4d921l.jpg"
 
 [wallpaper.monitors.DP-1]
 path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
@@ -133,7 +132,7 @@ path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
 path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
 
 [wallpaper.monitors.eDP-1]
-path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+path = "/home/nadroux/Pictures/wallhaven-4d921l.jpg"
 
 [widget.battery]
 display_mode = "graphic"

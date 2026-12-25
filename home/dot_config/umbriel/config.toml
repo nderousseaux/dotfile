@@ -232,7 +232,15 @@ variant = "mac"
 # Syntax: https://docs.noctalia.dev/umbriel/keybinds/
 # Actions: https://docs.noctalia.dev/umbriel/actions/
 [keybinds]
+# Verrouiller
+"Mod+Alt+L" = "spawn noctalia msg session lock"
 
+# Captures d'écran
+"Ctrl+Shift+1" = "spawn noctalia msg screenshot-region"
+"Ctrl+Shift+2" = "spawn noctalia msg screenshot-fullscreen"
+"Mod+Shift+A" = "spawn noctalia msg screenshot-annotate"
+"Mod+B" = "spawn firefow"
+"Mod+E" = "spawn luciole"
 "Mod+Shift+W" = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser"
 "Mod+S" = "spawn noctalia msg panel-toggle control-center"
 "Mod+Shift+S" = "spawn noctalia msg settings-toggle"
