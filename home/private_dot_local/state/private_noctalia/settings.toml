@@ -3,20 +3,6 @@ config_version = 20
 [bar.default]
 capsule = true
 capsule_fill = "surface"
-end = [
-    "keyboard_layout",
-    "media",
-    "tray",
-    "notifications",
-    "clipboard",
-    "network",
-    "bluetooth",
-    "volume",
-    "brightness",
-    "battery",
-    "control-center",
-    "session"
-]
 reserve_space = false
 smart_auto_hide = true
 start = [ "launcher", "workspaces" ]
