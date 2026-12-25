@@ -1,0 +1,11 @@
+[Unit]
+Description=Synchronisation Seafile
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/bin/seaf-cli start -c %h/.config/seafile
+ExecStop=/usr/bin/seaf-cli stop -c %h/.config/seafile
+
+[Install]
+WantedBy=default.target

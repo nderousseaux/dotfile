@@ -8,5 +8,7 @@
 .local/bin/capture
 .config/systemd
 .config/fish/functions/aconf.fish
+.config/fish/functions/seaf.fish
 .config/user-dirs.dirs
 {{ end }}
+.config/seafile
