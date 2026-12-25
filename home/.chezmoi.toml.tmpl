@@ -1,0 +1,5 @@
+{{- $nom := promptStringOnce . "nom" "Ton nom pour Git" -}}
+{{- $email := promptStringOnce . "email" "Ton email pour Git" -}}
+[data]
+    nom = {{ $nom | quote }}
+    email = {{ $email | quote }}

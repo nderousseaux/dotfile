@@ -1,0 +1,9 @@
+[include]
+    path = ~/.config/git/identite
+[init]
+    defaultBranch = main
+[push]
+    autoSetupRemote = true
+[alias]
+    st = status -sb
+    lg = log --oneline --graph --all
