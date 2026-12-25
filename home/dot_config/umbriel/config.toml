@@ -16,7 +16,7 @@
 files = []
 
 [include.optional]
-files = []
+files = ["clavier.toml", "~/Code/poste/umbriel/perso.toml", ]
 
 # ==============================================================================
 # General
@@ -78,23 +78,6 @@ lid_open = "umbriel msg output-enable eDP-1"
 # sdr_transfer = "gamma22" # Or "srgb" for piecewise SDR decoding in HDR.
 # color_profile = "edid" # Or an ICC path. sdr_gamut = "srgb" enables SDR LUT mapping and optional vcgt calibration.
 # sdr_gamut = "srgb" # Map untagged SDR into the panel gamut; "native" stages no mapping.
-[output."iiyama Corporation PL2760Q 1154100201441"]
-mode = "2560x1440@60"
-position = [2560, 0]
-
-[output."iiyama Corporation PL2760Q 1154100301069"]
-mode = "2560x1440@60"
-position = [0, 0]
-
-[output.eDP-1]
-position = [1600, 1440]
-
-
-# ==============================================================================
-# Appearance
-# Blur uses a smaller radius than the built-in default.
-# https://docs.noctalia.dev/umbriel/appearance/
-#
 [appearance.blur]
 radius = 3
 
@@ -189,48 +172,7 @@ natural_scroll = true
 
 [input.keyboard]
 numlock_toggle = true
-layout = "fr,us"
 
-[[input.device]]
-name = "Apple Inc. Magic Keyboard"
-layout = "fr,us"
-variant = "mac"
-
-# Focus can follow the pointer across tiled, floating, and pinned windows.
-#
-# [input.focus]
-# follows_mouse = "sloppy" # "off", "sloppy", or "always"; always also refocuses after layout and workspace changes.
-# hover_raises = false # Hover focuses only; clicks and keybinds raise.
-# hover_raise_delay_ms = 500 # Focus immediately, raise after staying over a window for 500 ms.
-# refocus_raises = false # Refocused windows (workspace/output switches, unfocusing layers, etc) only focus and do not raise the window.
-
-# Confine touch input to one display.
-#
-# [input.touch]
-# enabled = true
-# map_to_output = "eDP-1"
-
-# Touchpad swipes per finger count and direction: "workspaces", "overview",
-# "overview_spread", or "none". https://docs.noctalia.dev/umbriel/input/#touchpad-gestures
-#
-# [input.touchpad.gestures.four_finger]
-# up = "overview"
-# down = "overview_spread"
-
-# ==============================================================================
-# Global shortcut overrides use exact application and shortcut IDs.
-# An empty value disables a shortcut; new IDs still require physical approval.
-#
-# [global_shortcuts."org.example.App"]
-# "push-to-talk" = "Mod+Shift+M"
-# "toggle-overlay" = ""
-
-# ==============================================================================
-# Keybinds
-# Defining this table replaces the built-in bind set, so every active bind that
-# should remain available is listed here.
-# Syntax: https://docs.noctalia.dev/umbriel/keybinds/
-# Actions: https://docs.noctalia.dev/umbriel/actions/
 [keybinds]
 # Verrouiller
 "Mod+Alt+L" = "spawn noctalia msg session lock"
