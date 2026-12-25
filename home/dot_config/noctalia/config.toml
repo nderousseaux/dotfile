@@ -1,0 +1,6 @@
+[shell]
+polkit_agent = true
+
+[shell.keyboard_layout.custom_labels]
+"French" = "PC"
+"French (Macintosh)" = "Mac"
