@@ -9,6 +9,7 @@ enregistre() {
 }
 
 mkdir -p "$poste/etat"
+cp "$HOME/.local/state/noctalia/settings.toml" "$poste/etat/noctalia-settings.toml" || true
 pacman -Qqen > "$poste/etat/paquets-depots.txt"
 pacman -Qqem > "$poste/etat/paquets-aur.txt" || true
 if command -v flatpak > /dev/null; then

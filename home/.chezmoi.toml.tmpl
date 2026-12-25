@@ -1,5 +1,9 @@
-{{- $nom := promptStringOnce . "nom" "Ton nom pour Git" -}}
-{{- $email := promptStringOnce . "email" "Ton email pour Git" -}}
+{{- $nom := promptStringOnce . "nom" "Your name (for Git commits)" -}}
+{{- $email := promptStringOnce . "email" "Your email (for Git commits)" -}}
+{{- $clavier := promptStringOnce . "clavier" "Keyboard layout (us, fr, de...)" -}}
+{{- $perso := promptBoolOnce . "perso" "Do you own the private companion repo? (say false if you are just trying this out)" false -}}
 [data]
     nom = {{ $nom | quote }}
     email = {{ $email | quote }}
+    clavier = {{ $clavier | quote }}
+    perso = {{ $perso }}

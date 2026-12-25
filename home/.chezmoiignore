@@ -2,3 +2,11 @@
 **/*.bak
 .config/fish/fish_variables
 .config/mozilla
+
+{{ if not .perso }}
+.ssh
+.local/bin/capture
+.config/systemd
+.config/fish/functions/aconf.fish
+.config/user-dirs.dirs
+{{ end }}
