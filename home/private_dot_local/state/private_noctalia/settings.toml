@@ -7,6 +7,9 @@ reserve_space = false
 smart_auto_hide = true
 start = [ "launcher", "workspaces" ]
 
+[location]
+auto_locate = true
+
 [lockscreen_widgets]
 enabled = false
 schema_version = 2
@@ -104,11 +107,33 @@ widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1", 
         show_unlock_hint = true
         show_weather = true
 
+[nightlight]
+enabled = true
+temperature_night = 5500
+
+[plugins]
+enabled = [ "noctalia/wallhaven" ]
+
 [theme]
 builtin = "Noctalia"
 mode = "auto"
 source = "builtin"
 wallpaper_scheme = "m3-content"
+
+[wallpaper.default]
+path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+
+[wallpaper.last]
+path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+
+[wallpaper.monitors.DP-1]
+path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+
+[wallpaper.monitors.HDMI-A-1]
+path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
+
+[wallpaper.monitors.eDP-1]
+path = "/home/nadroux/Pictures/wallhaven-lyv8my.jpg"
 
 [widget.battery]
 display_mode = "graphic"

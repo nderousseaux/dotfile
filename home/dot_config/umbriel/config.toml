@@ -79,11 +79,11 @@ lid_open = "umbriel msg output-enable eDP-1"
 # color_profile = "edid" # Or an ICC path. sdr_gamut = "srgb" enables SDR LUT mapping and optional vcgt calibration.
 # sdr_gamut = "srgb" # Map untagged SDR into the panel gamut; "native" stages no mapping.
 [output."iiyama Corporation PL2760Q 1154100201441"]
-mode = "2560x1440@144"
+mode = "2560x1440@60"
 position = [2560, 0]
 
 [output."iiyama Corporation PL2760Q 1154100301069"]
-mode = "2560x1440@144"
+mode = "2560x1440@60"
 position = [0, 0]
 
 [output.eDP-1]
@@ -184,13 +184,16 @@ radius = 3
 # x11_input_allow = false # true lets any X11 app control the desktop without a prompt
 # tiled_edge_resize = false # true resizes tiled windows by dragging their edges
 #
+[input.touchpad]
+natural_scroll = true
+
 [input.keyboard]
 numlock_toggle = true
-layout = "fr"
+layout = "fr,us"
 
 [[input.device]]
 name = "Apple Inc. Magic Keyboard"
-layout = "fr"
+layout = "fr,us"
 variant = "mac"
 
 # Focus can follow the pointer across tiled, floating, and pinned windows.
@@ -230,12 +233,16 @@ variant = "mac"
 # Actions: https://docs.noctalia.dev/umbriel/actions/
 [keybinds]
 
+"Mod+Shift+W" = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser"
+"Mod+S" = "spawn noctalia msg panel-toggle control-center"
+"Mod+Shift+S" = "spawn noctalia msg settings-toggle"
+
 # Applications and session
 "Mod+Return" = { action = "spawn alacritty", repeat = false }
 "Mod" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false }
 "Mod+Escape" = "session-quit"
-"Mod+Shift+Escape" = { action = "shortcuts-inhibit-toggle", allow_when_inhibited = true, repeat = false }
+"Mod+Shift+Escape" = "cheatsheet-toggle"
 
 # Media, volume and brightness keys from any input device, routed through the
 # Noctalia shell so its OSDs show. Safe while the session is locked.
@@ -280,8 +287,12 @@ variant = "mac"
 "Mod+Ctrl+Equal" = "window-modify-secondary-extent +0.02"
 "Mod+Comma" = "window-consume-left"
 "Mod+Period" = "window-consume-right"
+"Mod+colon" = "window-consume-right"
 "Mod+Ctrl+Comma" = "window-consume-from-left"
 "Mod+Ctrl+Period" = "window-consume-from-right"
+"Mod+Ctrl+semicolon" = "window-consume-or-expel-right"
+"Mod+Ctrl+colon" = "window-consume-or-expel-left"
+"Mod+Ctrl+exclam" = "window-consume-from-right"
 # Needs layout.mode = "dwindle".
 # "Mod+Alt+T" = "layout-toggle-split"
 "Mod+W" = { action = "column-toggle-tabbed", repeat = false }
@@ -295,6 +306,8 @@ variant = "mac"
 "Mod+O" = { action = "overview-toggle", repeat = false }
 # Optional live window overview, independent of the workspace overview.
 # "Mod+Shift+O" = { action = "overview-toggle spread", repeat = false }
+"Alt+Tab" = "spawn noctalia msg window-switcher hold"
+"Alt+Shift+Tab" = "spawn noctalia msg window-switcher hold reverse"
 
 # Workspaces
 # Default binds use positional `--index` slots on the current output (for dynamic workspaces).
@@ -312,13 +325,19 @@ variant = "mac"
 # Swap the active workspace's windows with position 3, keeping their layout. Names stay in place.
 # "Mod+Ctrl+3" = "workspace-swap --index 3"
 "Mod+1" = "workspace-switch --index 1"
+"Mod+ampersand" = "workspace-switch --index 1"
 "Mod+2" = "workspace-switch --index 2"
 "Mod+3" = "workspace-switch --index 3"
+"Mod+quotedbl" = "workspace-switch --index 3"
 "Mod+4" = "workspace-switch --index 4"
+"Mod+apostrophe" = "workspace-switch --index 4"
 "Mod+5" = "workspace-switch --index 5"
+"Mod+parenleft" = "workspace-switch --index 5"
 "Mod+6" = "workspace-switch --index 6"
 "Mod+7" = "workspace-switch --index 7"
 "Mod+8" = "workspace-switch --index 8"
+"Mod+underscore" = "workspace-switch --index 8"
+"Mod+exclam" = "workspace-switch --index 8"
 "Mod+9" = "workspace-switch --index 9"
 "Mod+Shift+1" = "window-move-to-workspace --index 1"
 "Mod+Shift+2" = "window-move-to-workspace --index 2"
