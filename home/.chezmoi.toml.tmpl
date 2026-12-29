@@ -6,3 +6,7 @@
     nom = {{ $nom | quote }}
     email = {{ $email | quote }}
     clavier = {{ $clavier | quote }}
+
+# Refuse to add a file that looks like it contains a secret
+[add]
+    secrets = "error"

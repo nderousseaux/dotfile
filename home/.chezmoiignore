@@ -1,6 +1,8 @@
 **/*.bak
+**/.env
 .config/fish/fish_variables
 .config/claude-code/.claude.json*
 .config/claude-code/.credentials.json
-.config/claude-code/backups
-.config/claude-code/projects
+{{- /* My own exclusion list, when the private repo is there. */}}
+{{ $mine := joinPath .chezmoi.homeDir ".local/share/poste/home/.chezmoiignore" }}
+{{- if stat $mine }}{{ include $mine }}{{ end }}
