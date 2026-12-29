@@ -11,7 +11,7 @@
 "Mod+N" = "spawn obsidian"
 "Mod+V" = { action = "spawn codium", repeat = false }
 "Mod+dollar" = "spawn euro-office-euro-office"
-
+"Mod+Ctrl+V" = "spawn noctalia msg panel-toggle clipboard"
 # Session
 "Mod+Alt+L" = "spawn noctalia msg session lock"
 "Mod+Escape" = "session-quit"
