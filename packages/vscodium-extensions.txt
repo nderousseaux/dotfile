@@ -1,1 +1,0 @@
-# One extension ID per line

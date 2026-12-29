@@ -1,8 +1,0 @@
-#!/bin/bash
-extensions=(
-{{ include "../packages/vscodium-extensions.txt" -}}
-)
-command -v codium >/dev/null || exit 0
-for e in "${extensions[@]}"; do
-    codium --install-extension "$e" </dev/null || true
-done
