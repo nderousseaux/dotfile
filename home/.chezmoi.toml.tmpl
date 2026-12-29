@@ -1,7 +1,6 @@
 {{- $nom := promptStringOnce . "nom" "Git name" -}}
 {{- $email := promptStringOnce . "email" "Git email" -}}
 {{- $clavier := promptStringOnce . "clavier" "Keyboard layout (us or fr or de...)" -}}
-sourceDir = {{ .chezmoi.workingTree | quote }}
 
 [data]
     nom = {{ $nom | quote }}
