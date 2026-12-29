@@ -8,3 +8,4 @@ wtype                  # simulates typing (auto-paste)
 nwg-displays           # monitor layout
 git
 vim
+jq

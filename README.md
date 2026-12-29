@@ -1,6 +1,6 @@
 # dotfiles
 
-My Linux desktop: [Umbriel](https://docs.noctalia.dev/umbriel/) (scrolling Wayland compositor), [Noctalia](https://docs.noctalia.dev/) (bar, launcher, lock screen), Alacritty, fish, and the apps I use every day. Managed with [chezmoi](https://www.chezmoi.io/).
+My Linux desktop: [Umbriel](https://docs.noctalia.dev/umbriel/), [Noctalia](https://docs.noctalia.dev/), Alacritty, fish, and some apps I use every day. Managed with [chezmoi](https://www.chezmoi.io/).
 
 Made for [CachyOS](https://cachyos.org/): some packages are not in the regular Arch repositories.
 
