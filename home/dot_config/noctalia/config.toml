@@ -1,6 +1,74 @@
+# Changes made in the Settings app are saved in ~/.local/state/noctalia/settings.toml
+# and win over this file. Move here the ones worth keeping.
+
 [shell]
 polkit_agent = true
 
 [shell.keyboard_layout.custom_labels]
 "French" = "PC"
 "French (Macintosh)" = "Mac"
+
+# Colors follow the wallpaper, light or dark follows the sun.
+[theme]
+builtin = "Noctalia"
+source = "wallpaper"
+wallpaper_scheme = "muted"
+mode = "auto"
+
+[location]
+auto_locate = true
+
+[nightlight]
+enabled = true
+temperature_night = 5500
+
+[plugins]
+enabled = ["noctalia/wallhaven", "noctalia/umbriel-companion", "noctalia/bitwarden"]
+
+[bar.default]
+capsule = true
+capsule_fill = "surface"
+reserve_space = false
+smart_auto_hide = true
+start = ["launcher", "bar", "workspaces"]
+
+[widget.bar]
+type = "noctalia/umbriel-companion:bar"
+
+[widget.battery]
+display_mode = "graphic"
+show_label = false
+
+[widget.brightness]
+show_label = false
+
+[widget.control-center]
+glyph = "settings"
+
+[widget.media]
+hide_when_no_media = true
+
+[widget.volume]
+show_label = false
+
+[widget.wallpaper]
+enabled = false
+
+# Lock after 10 min, screen off after 11, suspend after 15.
+[idle]
+behavior_order = ["lock", "screen-off", "lock-and-suspend"]
+
+[idle.behavior.lock]
+action = "lock"
+enabled = true
+timeout = 600.0
+
+[idle.behavior.screen-off]
+action = "screen_off"
+enabled = true
+timeout = 660.0
+
+[idle.behavior.lock-and-suspend]
+action = "lock_and_suspend"
+enabled = true
+timeout = 900.0

@@ -1,0 +1,9 @@
+#!/bin/bash
+# Installs what is missing, never removes anything.
+# Runs again only when one of the lists changes.
+packages=(
+{{ include "../packages/desktop.txt" -}}
+{{ include "../packages/apps.txt" -}}
+)
+command -v pacman >/dev/null || { echo "pacman not found: skipping packages."; exit 0; }
+sudo pacman -S --needed "${packages[@]}"

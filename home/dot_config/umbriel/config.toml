@@ -16,7 +16,8 @@
 files = []
 
 [include.optional]
-files = ["clavier.toml", "~/Code/poste/umbriel/perso.toml", ]
+# perso.toml: monitors, devices and personal keybinds, outside of this repo.
+files = ["clavier.toml", "perso.toml"]
 
 # ==============================================================================
 # General
@@ -174,6 +175,12 @@ natural_scroll = true
 numlock_toggle = true
 
 [keybinds]
+"Mod+V" = { action = "spawn codium", repeat = false }
+"Mod+Ctrl+T" = { action = "window-center", repeat = false }
+"Mod+Ctrl+Left" = "output-focus-left"
+"Mod+Ctrl+Right" = "output-focus-right"
+"Mod+Ctrl+Up" = "output-focus-up"
+"Mod+Ctrl+Down" = "output-focus-down"
 # Verrouiller
 "Mod+Alt+L" = "spawn noctalia msg session lock"
 
@@ -183,6 +190,10 @@ numlock_toggle = true
 "Mod+Shift+A" = "spawn noctalia msg screenshot-annotate"
 "Mod+B" = "spawn firefox"
 "Mod+E" = "spawn luciole"
+"Mod+N" = "spawn obsidian"
+"Mod+D" = "spawn element-desktop"
+"Mod+C" = "spawn thunderbird"
+"Mod+dollar" = "spawn euro-office-euro-office"
 "Mod+Shift+W" = "spawn noctalia msg panel-toggle noctalia/wallhaven:browser"
 "Mod+S" = "spawn noctalia msg panel-toggle control-center"
 "Mod+Shift+S" = "spawn noctalia msg settings-toggle"

@@ -1,9 +1,9 @@
-{{- $nom := promptStringOnce . "nom" "Your name (for Git commits)" -}}
-{{- $email := promptStringOnce . "email" "Your email (for Git commits)" -}}
-{{- $clavier := promptStringOnce . "clavier" "Keyboard layout (us, fr, de...)" -}}
-{{- $perso := promptBoolOnce . "perso" "Do you own the private companion repo? (say false if you are just trying this out)" false -}}
+{{- $nom := promptStringOnce . "nom" "Git name" -}}
+{{- $email := promptStringOnce . "email" "Git email" -}}
+{{- $clavier := promptStringOnce . "clavier" "Keyboard layout (us or fr or de...)" -}}
+sourceDir = {{ .chezmoi.workingTree | quote }}
+
 [data]
     nom = {{ $nom | quote }}
     email = {{ $email | quote }}
     clavier = {{ $clavier | quote }}
-    perso = {{ $perso }}

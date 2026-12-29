@@ -1,5 +1,8 @@
 [include]
     path = ~/.config/git/identite
+[include]
+    # Optional, outside of this repo. Git ignores it when it is missing.
+    path = ~/.config/git/local
 [init]
     defaultBranch = main
 [push]

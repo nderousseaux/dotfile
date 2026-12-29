@@ -1,6 +1,0 @@
-[Unit]
-Description=Capture quotidienne de la config
-
-[Service]
-Type=oneshot
-ExecStart=%h/.local/bin/capture

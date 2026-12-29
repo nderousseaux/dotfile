@@ -1,0 +1,6 @@
+{{- /* create_: never overwrites an existing SSH config. */ -}}
+# Hosts live in ~/.ssh/config.d/*.conf, outside of this repo.
+Include config.d/*.conf
+
+Host *
+    IdentitiesOnly yes

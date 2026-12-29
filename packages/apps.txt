@@ -1,0 +1,9 @@
+firefox
+thunderbird
+element-desktop        # Matrix chat
+obsidian               # notes
+euro-office-bin        # office suite
+vscodium               # code editor
+claude-desktop
+bitwarden              # passwords
+bitwarden-cli

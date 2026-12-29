@@ -1,0 +1,10 @@
+umbriel                # compositor
+noctalia               # bar, launcher, notifications, lock screen
+alacritty              # terminal
+cachyos-fish-config    # fish shell, with CachyOS defaults
+luciole                # file manager
+gnome-keyring          # stores application passwords
+wtype                  # simulates typing (auto-paste)
+nwg-displays           # monitor layout
+git
+vim
