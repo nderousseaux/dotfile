@@ -84,4 +84,6 @@ bindings = [
 { key = "B", mods = "Control|Shift", action = "SearchBackward" },
 { key = "C", mods = "Control|Shift", mode = "Vi", action = "ClearSelection" },
 { key = "Key0", mods = "Control", action = "ResetFontSize" },
+# New line in Claude Code
+{ key = "Return", mods = "Shift", chars = "\u001B\r" },
 ]
