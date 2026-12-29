@@ -1,37 +1,12 @@
 # dotfiles
 
-My Linux desktop: [Umbriel](https://docs.noctalia.dev/umbriel/), [Noctalia](https://docs.noctalia.dev/), Alacritty, fish, and some apps I use every day. Managed with [chezmoi](https://www.chezmoi.io/).
-
-Made for [CachyOS](https://cachyos.org/): some packages are not in the regular Arch repositories.
-
-## Try it
+My Linux desktop: [Umbriel](https://docs.noctalia.dev/umbriel/), [Noctalia](https://docs.noctalia.dev/) and fish, on [CachyOS](https://cachyos.org/).
 
 ```sh
 sudo pacman -S --needed chezmoi git
 chezmoi init nderousseaux/dotfile
-chezmoi diff     # it replaces existing files: read this first
-chezmoi apply    # installs the packages, then writes the config
+chezmoi diff     # it replaces your files: read this first
+chezmoi apply    # also installs the apps listed in packages/
 ```
 
-Then log out and pick **Umbriel** on the login screen. For the config without the packages: `chezmoi apply --exclude=scripts`.
-
-## Shortcuts
-
-| Keys | Action |
-|---|---|
-| Super | Launcher |
-| Super + Enter | Terminal |
-| Super + B / C / D | Firefox / Thunderbird / Element |
-| Super + E / N / V | Files / Obsidian / VSCodium |
-| Super + S | Control center |
-| Super + arrows | Move focus |
-| Super + O | Overview |
-| Super + Q | Close window |
-| Super + Shift + Escape | All shortcuts |
-
-## Layout
-
-- `packages/`: what gets installed
-- `home/`: config files
-
-Private settings plug in without touching this repo, and are ignored when missing: `~/.ssh/config.d/*.conf`, `~/.config/git/local`, `~/.config/umbriel/perso.toml`.
+Log out, then pick **Umbriel** on the login screen. Super opens the launcher, Super + Shift + Escape shows every shortcut.
