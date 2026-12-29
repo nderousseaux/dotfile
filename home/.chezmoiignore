@@ -1,2 +1,6 @@
 **/*.bak
 .config/fish/fish_variables
+.config/claude-code/.claude.json*
+.config/claude-code/.credentials.json
+.config/claude-code/backups
+.config/claude-code/projects
