@@ -7,3 +7,4 @@ vscodium               # code editor
 claude-desktop
 bitwarden              # passwords
 bitwarden-cli
+claude-code
