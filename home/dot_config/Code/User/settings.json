@@ -1,1 +1,8 @@
-{}
+{
+    "leetcode.workspaceFolder": "Projects/leetcode",
+    "leetcode.hint.configWebviewMarkdown": false,
+    "leetcode.hint.commentDescription": false,
+    "workbench.colorTheme": "Visual Studio Dark",
+    "leetcode.hint.setDefaultLanguage": false,
+    "leetcode.hint.commandShortcut": false
+}
