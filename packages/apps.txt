@@ -3,7 +3,7 @@ thunderbird
 element-desktop        # Matrix chat
 obsidian               # notes
 euro-office-bin        # office suite
-vscodium               # code editor
+visual-studio-code-bin # code editor (AUR)
 claude-desktop
 bitwarden              # passwords
 bitwarden-cli

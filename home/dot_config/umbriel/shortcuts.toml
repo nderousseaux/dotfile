@@ -9,7 +9,7 @@
 "Mod+D" = "spawn element-desktop"
 "Mod+E" = "spawn luciole"
 "Mod+N" = "spawn obsidian"
-"Mod+V" = { action = "spawn codium", repeat = false }
+"Mod+V" = { action = "spawn code", repeat = false }
 "Mod+dollar" = "spawn euro-office-euro-office"
 "Mod+Ctrl+V" = "spawn noctalia msg panel-toggle clipboard"
 # Session

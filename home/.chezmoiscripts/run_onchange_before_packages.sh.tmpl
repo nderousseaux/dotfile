@@ -6,4 +6,5 @@ packages=(
 {{ include "../packages/apps.txt" -}}
 )
 command -v pacman >/dev/null || { echo "pacman not found: skipping packages."; exit 0; }
-sudo pacman -S --needed "${packages[@]}"
+sudo pacman -S --needed paru    # also installs packages from the AUR
+paru -S --needed "${packages[@]}"
