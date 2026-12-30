@@ -8,3 +8,4 @@ claude-desktop
 bitwarden              # passwords
 bitwarden-cli
 claude-code
+uv                     # installs Python tools (mail-mcp)
